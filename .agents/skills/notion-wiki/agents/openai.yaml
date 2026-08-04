@@ -1,0 +1,4 @@
+interface:
+  display_name: "Notion Wiki"
+  short_description: "Maintain an LLM-compiled wiki stored in Notion"
+  default_prompt: "Use my Notion wiki to ingest a source, answer a question, lint knowledge, or crystallize this session."
