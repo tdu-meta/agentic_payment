@@ -6,3 +6,8 @@
 __pycache__/
 *.py[cod]
 dist/
+services/paid-summary-publisher/.env
+services/paid-summary-publisher/dist/
+services/paid-summary-publisher/node_modules/
+services/paid-summary-publisher/data/*.tmp
+.research/

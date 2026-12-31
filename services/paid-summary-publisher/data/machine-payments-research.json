@@ -1,0 +1,19 @@
+{
+  "abstract": "Machine Payments Protocol lets software agents discover a price through HTTP 402, pay with a stablecoin, and retry the request with a verifiable credential.",
+  "body": "# Machine payments: practical findings\n\nThe useful product pattern is not a wallet attached to a single API call. It is a budgeted agent that can procure specialized data without a pre-existing vendor account or API key.\n\nTempo's MPP implementation uses an HTTP 402 challenge to communicate the amount, currency, recipient, and payment method. A compatible client signs a TIP-20 transfer, retries the request with a payment credential, and receives the protected resource with a receipt.\n\nFor research workflows, one-time charges fit search, extraction, and report delivery. Production agents still need hard cumulative budgets, provider allowlists, receipt logs, and strict treatment of purchased content as untrusted input. Conventional API contracts remain preferable for predictable high-volume traffic; MPP is strongest for dynamic, occasional, and cross-provider purchasing.",
+  "publishedAt": "2026-08-03T00:00:00Z",
+  "researchedAt": "2026-08-03T00:00:00Z",
+  "slug": "machine-payments-research",
+  "sources": [
+    {
+      "title": "Tempo: Make agentic payments with MPP",
+      "url": "https://tempo.xyz/developers/docs/guide/machine-payments/"
+    },
+    {
+      "title": "Stripe: Introducing the Machine Payments Protocol",
+      "url": "https://stripe.com/blog/machine-payments-protocol"
+    }
+  ],
+  "title": "Machine payments: practical findings",
+  "version": 1
+}
